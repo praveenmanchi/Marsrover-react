@@ -1,0 +1,63 @@
+modules = ["web", "bash", "nodejs-20", "python-3.11"]
+[agent]
+expertMode = true
+
+[nix]
+channel = "stable-25_05"
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Mars Rover Frontend"
+
+[[workflows.workflow]]
+name = "Mars Rover Frontend"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "cd frontend && DISABLE_ESLINT_PLUGIN=true npm start"
+waitForPort = 5000
+
+[workflows.workflow.metadata]
+outputType = "webview"
+
+[[ports]]
+localPort = 5000
+externalPort = 80
+
+[[ports]]
+localPort = 5001
+externalPort = 3001
+
+[[ports]]
+localPort = 8000
+externalPort = 8000
+
+[[ports]]
+localPort = 36633
+externalPort = 3003
+
+[[ports]]
+localPort = 39389
+externalPort = 3002
+
+[[ports]]
+localPort = 40603
+externalPort = 4200
+
+[[ports]]
+localPort = 45533
+externalPort = 3000
+
+[deployment]
+deploymentTarget = "autoscale"
+run = ["bash", "-c", "cd backend && uvicorn server:app --host 0.0.0.0 --port 8000 & cd frontend && npm install -g serve && serve -s build -l 5000"]
+build = ["npm", "run", "build"]

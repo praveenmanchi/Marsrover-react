@@ -1,0 +1,38 @@
+Uncaught runtime errors:
+×
+ERROR
+Objects are not valid as a React child (found: object with keys {$$typeof, type, key, props, _owner, _store}). If you meant to render a collection of children, use an array instead.
+    at throwOnInvalidObjectType (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:35085:13)
+    at reconcileChildFibers (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:35861:11)
+    at reconcileChildren (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:38786:32)
+    at updateForwardRef (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:38865:7)
+    at beginWork (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:40887:20)
+    at HTMLUnknownElement.callCallback (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:25866:18)
+    at Object.invokeGuardedCallbackDev (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:25910:20)
+    at invokeGuardedCallback (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:25967:35)
+    at beginWork$1 (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:45832:11)
+    at performUnitOfWork (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:45080:16)
+ERROR
+Objects are not valid as a React child (found: object with keys {$$typeof, type, key, props, _owner, _store}). If you meant to render a collection of children, use an array instead.
+    at throwOnInvalidObjectType (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:35085:13)
+    at reconcileChildFibers (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:35861:11)
+    at reconcileChildren (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:38786:32)
+    at updateForwardRef (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:38865:7)
+    at beginWork (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:40887:20)
+    at HTMLUnknownElement.callCallback (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:25866:18)
+    at Object.invokeGuardedCallbackDev (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:25910:20)
+    at invokeGuardedCallback (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:25967:35)
+    at beginWork$1 (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:45832:11)
+    at performUnitOfWork (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:45080:16)
+ERROR
+Objects are not valid as a React child (found: object with keys {$$typeof, type, key, props, _owner, _store}). If you meant to render a collection of children, use an array instead.
+    at throwOnInvalidObjectType (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:35085:13)
+    at reconcileChildFibers (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:35861:11)
+    at reconcileChildren (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:38786:32)
+    at updateForwardRef (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:38865:7)
+    at beginWork (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:40887:20)
+    at beginWork$1 (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:45810:18)
+    at performUnitOfWork (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:45080:16)
+    at workLoopSync (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:45003:9)
+    at renderRootSync (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:44976:11)
+    at recoverFromConcurrentError (https://779a9d1c-014b-44c7-8f82-92a1377c848c-00-24hhxudwkwuzs.pike.replit.dev/static/js/bundle.js:44468:24)
